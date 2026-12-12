@@ -4,7 +4,7 @@ import requests
 st.set_page_config(page_title="Weather Clothing Recommender", page_icon="👕")
 
 st.title("👕 Weather-Based Clothing Recommender")
-st.write("This App is created by Tanuj Jain")
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 # ---------- FUNCTION: GET LOCATION BY IP ----------
 def get_location_by_ip():
     try:
